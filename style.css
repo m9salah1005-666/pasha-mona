@@ -95,6 +95,7 @@ body {
 /* الزر الدائري المنتصف */
 .open-btn {
     position: relative;
+    top: 80px; /* عدّل الرقم براحتك: 20px سيكا، 50px أكتر شوية */
     z-index: 1000;
     width: 100px;
     height: 100px;
